@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\DeNano.Core\DeNano.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="WPF-UI" Version="4.3.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+
+    <!--
+      Product identity embedded in the .exe's resource section.
+      Visible in: Windows Properties (right-click exe → Details tab),
+                  SmartScreen "More info" dialog (Publisher line),
+                  AV scanners (read as heuristic context — anonymous exes look more suspicious).
+    -->
+    <AssemblyName>DeNano</AssemblyName>
+    <Product>DeNano</Product>
+    <Title>DeNano — Remove Chrome's Gemini Nano</Title>
+    <Description>Disables Chrome's silent download of the Gemini Nano on-device AI model. Reversible, fully local.</Description>
+    <Company>Handroll</Company>
+    <Authors>Handroll</Authors>
+    <Copyright>Copyright © 2026 Handroll</Copyright>
+    <Version>0.1.0</Version>
+    <FileVersion>0.1.0.0</FileVersion>
+    <AssemblyVersion>0.1.0.0</AssemblyVersion>
+  </PropertyGroup>
+
+</Project>
